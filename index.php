@@ -1,13 +1,13 @@
 <?php
 session_start();
 if (isset($_POST['pseudo'])) {
-    require_once __DIR__  . './config.php';
+    require_once __DIR__  . '/config.php';
     init_db();
     $pdo = get_db_connection();
     $stmt = $pdo->prepare('INSERT INTO connections (pseudo) VALUES (?)');
     $stmt->execute([$_POST['pseudo']]);
     $_SESSION['id'] = (int) $pdo->lastInsertId();
-    header('Location: ' . __DIR__ . './second_page.php');
+    header('Location: ' . __DIR__ . '/second_page.php');
     exit;
 }
 ?>
