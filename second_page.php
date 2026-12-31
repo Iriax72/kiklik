@@ -1,7 +1,7 @@
 <?php
 session_start();
 if (isset($_POST['message'])) {
-    require_once './config.php';
+    require_once __DIR__  . '/config.php';
     init_db();
     $pdo = get_db_connection();
     $stmt = $pdo->prepare("UPDATE connection SET text_message = $_POST['message'] WHERE id = $_SESSION['id']");
