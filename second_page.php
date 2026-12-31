@@ -1,0 +1,25 @@
+<?php
+session_start();
+if (isset($_POST['message'])) {
+    require_once './config.php';
+    init_db();
+    $pdo = get_db_connection();
+    $stmt = $pdo->prepare("UPDATE connection SET text_message = $_POST['message'] WHERE id = $_SESSION['id']");
+}
+?>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kiklik</title>
+</head>
+<body>
+    <h2>Merci !</h2>
+    <p>Ce site est en fait un peu nul, il ne fait rien... C'est juste pour voir qui clique vraiment sur mes liens. Ton pseudo est maintenant entegistré dans ma base de données. Je regarderai demain qui a vraiment fait le truc comme ça je serai fixé. (Je te vise pas tkt...)</p>
+    <form method="POST">
+        <textarea name="message" id="message">Tu peux me laisser un petit message dans cette boite de texte (c pas obligé). Fait gaffe si tu en a déjà envoyé un et que tu en renvoie un, le premier sera effacé.</textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+</body>
+</html>
