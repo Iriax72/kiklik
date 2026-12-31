@@ -37,6 +37,6 @@ function init_db() :void {
     CREATE TABLE IF NOT EXISTS connections (
         id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
         pseudo VARCHAR(50) NOT NULL,
-        text_message VARCHAR(1000) DEFAULT NULL,
+        text_message VARCHAR(1000) DEFAULT NULL
     );');
 }
