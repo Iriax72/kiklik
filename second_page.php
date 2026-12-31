@@ -5,7 +5,7 @@ if (isset($_POST['message'])) {
     init_db();
     $pdo = get_db_connection();
     $stmt = $pdo->prepare('UPDATE connection SET text_message = ? WHERE id = ?');
-    $stmt->execute([$_POST['message'], $_SESSION['id']])
+    $stmt->execute([$_POST['message'], $_SESSION['id']]);
 }
 ?>
 <!DOCTYPE html>
