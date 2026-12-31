@@ -4,7 +4,7 @@ if (isset($_POST['message'])) {
     require_once __DIR__  . '/config.php';
     init_db();
     $pdo = get_db_connection();
-    $stmt = $pdo->prepare('UPDATE connection SET text_message = ? WHERE id = ?');
+    $stmt = $pdo->prepare('UPDATE connections SET text_message = ? WHERE id = ?');
     $stmt->execute([$_POST['message'], $_SESSION['id']]);
 }
 ?>
