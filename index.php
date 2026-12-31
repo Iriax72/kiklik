@@ -19,7 +19,7 @@ if (isset($_POST['pseudo'])) {
     header('Location: ' . __DIR__ . '/second_page.php');
     exit;
 }
-} catch ($e) {
+} catch (Exception $e) {
     echo 'Erreur: ' . $e . '. n = ' . (string) $n;
 }
 ?>
