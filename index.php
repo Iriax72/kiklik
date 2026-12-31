@@ -7,7 +7,7 @@ if (isset($_POST['pseudo'])) {
     $stmt = $pdo->prepare('INSERT INTO connections (pseudo) VALUES (?)');
     $stmt->execute([$_POST['pseudo']]);
     $_SESSION['id'] = (int) $pdo->lastInsertId();
-    header('Location: ' . __DIR__ . '/second_page.php');
+    header('Location: ' . __DIR__ . '../second_page.php');
     exit;
 }
 ?>
