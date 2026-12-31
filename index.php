@@ -1,26 +1,14 @@
 <?php
-$n = 0;
-try{
 session_start();
-$n = 1;
 if (isset($_POST['pseudo'])) {
-    require_once __DIR__  . '/config.php';
-    $n=2;
+    require_once __DIR__  . './config.php';
     init_db();
-    $n=3;
     $pdo = get_db_connection();
-    $n=4;
     $stmt = $pdo->prepare('INSERT INTO connections (pseudo) VALUES (?)');
-    $n=5;
     $stmt->execute([$_POST['pseudo']]);
-    $n=6;
     $_SESSION['id'] = (int) $pdo->lastInsertId();
-    $n=7;
-    header('Location: ' . __DIR__ . '/second_page.php');
+    header('Location: ' . __DIR__ . './second_page.php');
     exit;
-}
-} catch (Exception $e) {
-    echo 'Erreur: ' . $e . '. n = ' . (string) $n;
 }
 ?>
 <!DOCTYPE html>
