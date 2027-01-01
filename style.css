@@ -23,3 +23,11 @@ form {
 form * {
     width: 100%;
 }
+
+h2 {
+    padding-top: 0;
+}
+
+textarea {
+    min-height: 100px;
+}
