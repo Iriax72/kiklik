@@ -2,6 +2,10 @@
     box-sizing: border-box;
 }
 
+input, textarea, p {
+    font-size: 24px;
+}
+
 .flex-container {
     display: flex;
     flex-direction: column;
@@ -26,6 +30,7 @@ form * {
 
 h2 {
     padding-top: 0;
+    font-size: 31px;
 }
 
 textarea {
