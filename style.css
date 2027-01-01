@@ -1,9 +1,15 @@
+:root {
+    --green: #3c7;
+    --black: #350000;
+}
+
 * {
     box-sizing: border-box;
 }
 
 input, textarea, p {
     font-size: 24px;
+    color: var(--green);
 }
 
 .flex-container {
@@ -15,6 +21,7 @@ input, textarea, p {
 }
 
 body {
+    background: var(--black);
     margin: 0;
     padding: 50px 30vw;
     max-height: 100vh;
@@ -31,8 +38,17 @@ form * {
 h2 {
     padding-top: 0;
     font-size: 31px;
+    color: var(--green);
 }
 
 textarea {
     min-height: 100px;
+    border: 2px solid var(--green);
+    border-radius: 5px;
+}
+
+button {
+    background: var(--green);
+    color: var(--black);
+    border-radius: 5px;
 }
