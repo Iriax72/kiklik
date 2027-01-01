@@ -17,9 +17,10 @@ if (isset($_POST['pseudo'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>kiklik</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
-<body>
-    <form method="POST">
+<body class="flex-container">
+    <form method="POST" class="flex-container">
         <input type="text" name="pseudo" id="pseudo" placeholder="Veuillez entrer un nom d'utilisateur / pseudo">
         <button type="submit">Valider</button>
     </form>
